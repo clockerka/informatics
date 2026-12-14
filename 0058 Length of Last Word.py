@@ -1,5 +1,10 @@
 def length_of_last_word(s):
-    news = s.rstrip(" ")
-    probel = news.rfind(" ")
-    dlina = len(s)
-    return dlina - probel - 1
+    schet = 0
+    last = 0
+    for i in s:
+        if i == " ":
+            schet = 0
+        else:
+            schet += 1
+            last = schet
+    return last
